@@ -1,6 +1,4 @@
 import ThemeToggle from "@/components/common/ThemeToggle";
-import UserCard from "@/components/user/UserCard";
-
 
 type User = {
     id: number;

@@ -1,4 +1,3 @@
-import Image from "next/image";
 import UserCard from "../../components/user/UserCard";
 import Greetings from "@/components/common/Greetings";
 
