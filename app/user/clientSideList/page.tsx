@@ -7,7 +7,7 @@ type User = {
   email: string;
 };
 
-export default function clientSideListPage() {
+export default function ClientSideListPage() {
   const { data, loading, error } = useFetch<User[]>(
     "https://jsonplaceholder.typicode.com/users"
   );
